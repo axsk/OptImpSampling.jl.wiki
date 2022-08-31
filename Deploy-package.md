@@ -4,11 +4,17 @@
 $ julia
 
 # go to REPL mode (read, evaluate, print, loop)
-> ]
+julia> ]
 
 # activate environment
-> activate .
+pkg> activate .
 
 # install packages following own manifest file
-> instantiate
+pkg> instantiate
+
+# import revise package
+julia> using Revise
+
+# include module (changes in module are automatically synchronized)
+julia> includet("src/logvar.jl") 
 ```
